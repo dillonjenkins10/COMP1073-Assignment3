@@ -1,3 +1,5 @@
+//Website where I found the api: https://github.com/public-apis/public-apis.git
+
 //here is the api connection from the website (Changed New Delhi to Toronto; Barrie)
 const url = 'https://api.weatherstack.com/current?access_key=989bad5fa3265d1ee5907dbffca45ddc&query=Toronto';
 const options = {
